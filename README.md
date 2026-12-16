@@ -1,6 +1,6 @@
 # bangumi-oped
 
-![Auto Sync OP/ED Data](https://github.com/bangumi-oped/bangumi-oped/actions/workflows/sync-oped.yml/badge.svg)
+![Auto Sync OP/ED Data](https://github.com/zakoway/bangumi-oped/actions/workflows/sync-oped.yml/badge.svg)
 
 `bangumi-oped` 是一个开源的动漫番剧片头（OP）与片尾（ED）跳过时间戳数据库。项目以 [Bangumi 番组计划](https://bgm.tv) 的 **Subject ID** 作为主键索引，旨在为各类第三方播放器、媒体服务器插件（如 Jellyfin/Emby/Plex 插件）、浏览器扩展及跳过脚本提供统一、标准化的 OP/ED 时间数据源。
 
@@ -138,12 +138,12 @@
 数据文件统一存储在 **`data` 分支** 下。第三方应用推荐通过以下方式在线获取时间戳文件：
 
 - **jsDelivr CDN（推荐，支持全球加速与国内稳定访问）**：
-  `https://cdn.jsdelivr.net/gh/uerax/bangumi-oped@data/<Subject_ID>/<Subject_ID>.txt`  
-  *示例*：`https://cdn.jsdelivr.net/gh/uerax/bangumi-oped@data/349319/349319.txt`
+  `https://cdn.jsdelivr.net/gh/zakoway/bangumi-oped@data/<Subject_ID>/<Subject_ID>.txt`\
+  *示例*：`https://cdn.jsdelivr.net/gh/zakoway/bangumi-oped@data/349319/349319.txt`
 
 - **GitHub Raw**：
-  `https://raw.githubusercontent.com/uerax/bangumi-oped/data/<Subject_ID>/<Subject_ID>.txt`  
-  *示例*：`https://raw.githubusercontent.com/uerax/bangumi-oped/data/349319/349319.txt`
+  `https://raw.githubusercontent.com/zakoway/bangumi-oped/data/<Subject_ID>/<Subject_ID>.txt`\
+  *示例*：`https://raw.githubusercontent.com/zakoway/bangumi-oped/data/349319/349319.txt`
 
 若克隆仓库或本地拉取 `data` 分支，只需根据 Bangumi Subject ID 读取对应的 `<Subject_ID>/<Subject_ID>.txt` 文件即可。Python 解析示例：
 
